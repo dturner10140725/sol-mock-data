@@ -1,0 +1,63 @@
+{
+ "note": "Fictional demo data for the Northline sneaker brand. Not real customers. Order systems hold order facts only; the caller supplies the condition of the shoes.",
+ "policy": {
+  "return_window_days": 45,
+  "returnable_condition": "unworn or lightly tried on",
+  "size_exchange": "free both ways",
+  "refund_timeline": "5 to 7 business days after carrier scan",
+  "human_review_over_usd": 400
+ },
+ "orders": [
+  {
+   "order_number": "EL-1111",
+   "customer": "Jordan Lee",
+   "email": "jordan@example.com",
+   "item": "Northline Stride Runner, white and grey",
+   "size": "10",
+   "delivered_days_ago": 12,
+   "total_usd": 139,
+   "within_window": true,
+   "in_stock_sizes": [
+    "10",
+    "10.5",
+    "11"
+   ],
+   "profile": {
+    "usual_size": "10",
+    "past_orders": 2,
+    "past_issues": 0
+   }
+  },
+  {
+   "order_number": "EL-1112",
+   "customer": "Casey Morgan",
+   "email": "casey@example.com",
+   "item": "Northline Court Low, black",
+   "size": "9",
+   "delivered_days_ago": 71,
+   "total_usd": 120,
+   "within_window": false,
+   "profile": {
+    "usual_size": "9",
+    "past_orders": 1,
+    "past_issues": 1
+   }
+  },
+  {
+   "order_number": "EL-1113",
+   "customer": "Riley Chen",
+   "email": "riley@example.com",
+   "item": "Northline Trail Pro, olive",
+   "size": "11",
+   "delivered_days_ago": 20,
+   "total_usd": 465,
+   "within_window": true,
+   "profile": {
+    "usual_size": "11",
+    "past_orders": 4,
+    "past_issues": 0,
+    "vip": true
+   }
+  }
+ ]
+}
