@@ -1,0 +1,19 @@
+{
+ "note": "Fictional demo data. Simulated return confirmations.",
+ "confirmations": {
+  "EL-1111": {
+   "eligible": true,
+   "type": "size_exchange",
+   "reference": "RET-5001",
+   "next_step": "Prepaid label emailed within minutes. New size ships free once the carrier scans the return."
+  },
+  "EL-1112": {
+   "eligible": false,
+   "reason": "Outside the 45-day window. Do not create. Offer a person."
+  },
+  "EL-1113": {
+   "eligible": false,
+   "reason": "Order total over 400 dollars. Hand off to a person."
+  }
+ }
+}
