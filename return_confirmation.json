@@ -1,0 +1,19 @@
+{
+ "note": "Fictional demo data. Simulated return confirmations.",
+ "confirmations": {
+  "NL-1001": {
+   "eligible": true,
+   "type": "size_exchange",
+   "reference": "RET-5001",
+   "next_step": "Prepaid label emailed within minutes. New size ships free once the carrier scans the return."
+  },
+  "NL-1002": {
+   "eligible": false,
+   "reason": "Worn and past 45 days. Do not create. Offer a person."
+  },
+  "NL-1003": {
+   "eligible": false,
+   "reason": "Order total over 400 dollars. Hand off to a person."
+  }
+ }
+}
